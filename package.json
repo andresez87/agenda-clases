@@ -1,0 +1,8 @@
+{
+  "name": "agenda-clases",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}
