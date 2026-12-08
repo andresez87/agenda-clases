@@ -2,7 +2,9 @@
 
 App web de una pantalla para el celular. Sirve cuando estudias y además trabajas: abre el día y ves qué hacer primero, el horario, los pendientes y el calendario del semestre. Se puede instalar y funciona sin conexión.
 
-La dirección publicada es [https://andresez87.github.io/agenda-clases/](https://andresez87.github.io/agenda-clases/).
+La dirección del sitio, cuando GitHub Pages usa la fuente **GitHub Actions**, es [https://andresez87.github.io/agenda-clases/](https://andresez87.github.io/agenda-clases/).
+
+La primera vez hay que activarlo a mano: en el repositorio, **Settings → Pages → Build and deployment → Source: GitHub Actions**. El workflow intenta activarlo (`enablement: true`), pero el token de Actions de este repositorio no tiene permiso para crear el sitio. Después de activarlo, vuelve a ejecutar el workflow «GitHub Pages» o haz un push a `main`.
 
 ## Qué hace
 
